@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Stay — 5-Star Resort Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container-fluid">
+            <a href="index.html" class="nav-logo"><span>Luxury</span> Stay</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn-book-nav">Book Now</a>
+            <div class="hamburger" onclick="document.querySelector('.mobile-menu').classList.add('open')">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <button class="mobile-close" onclick="document.querySelector('.mobile-menu').classList.remove('open')">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" style="color: var(--gold-light); font-size: 1.2rem; letter-spacing: 3px; margin-top: 1rem;">Book Now</a>
+    </div>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">✦ Five Star Experience</div>
+            <h1>Welcome to<br /><em>Luxury Stay</em></h1>
+            <p>Indulge in an extraordinary retreat where timeless elegance meets modern sophistication. Every moment is crafted to surpass your expectations.</p>
+            <a href="contact.html" class="btn-primary-gold">Reserve Your Stay</a>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-grid">
+            <div class="about-image-wrap reveal">
+                <img src="images/byui.jpeg" alt="Hotel Lobby" />
+                <div class="about-image-frame"></div>
+                <div class="about-badge">
+                    <span class="number">25</span>
+                    <span class="text">Years</span>
+                </div>
+            </div>
+            <div class="about-text reveal reveal-delay-2">
+                <span class="label">About Us</span>
+                <h2>Where Elegance<br /><em>Becomes a Lifestyle</em></h2>
+                <p>Nestled among breathtaking landscapes, Luxury Stay has been the epitome of refined hospitality for over two decades. Our commitment to excellence is woven into every detail.</p>
+                <p>From our award-winning cuisine to our world-class spa, every experience is designed to transport you into a world of unparalleled comfort.</p>
+                <div class="about-features">
+                    <div class="about-feat">
+                        <div class="about-feat-icon"><i class="fas fa-gem"></i></div>
+                        <span>Premium Amenities</span>
+                    </div>
+                    <div class="about-feat">
+                        <div class="about-feat-icon"><i class="fas fa-heart"></i></div>
+                        <span>Personalized Care</span>
+                    </div>
+                    <div class="about-feat">
+                        <div class="about-feat-icon"><i class="fas fa-mountain"></i></div>
+                        <span>Stunning Views</span>
+                    </div>
+                    <div class="about-feat">
+                        <div class="about-feat-icon"><i class="fas fa-leaf"></i></div>
+                        <span>Eco Conscious</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section" id="features">
+        <div class="section-title reveal">
+            <span class="label">Our Offerings</span>
+            <h2>Exceptional <em>Experiences</em></h2>
+            <div class="gold-line"></div>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card reveal reveal-delay-1">
+                <div class="feature-icon"><i class="fas fa-bed"></i></div>
+                <h4>Luxury Rooms</h4>
+                <p>Spacious suites adorned with handcrafted furnishings and panoramic views of the surrounding paradise.</p>
+            </div>
+            <div class="feature-card reveal reveal-delay-2">
+                <div class="feature-icon"><i class="fas fa-wifi"></i></div>
+                <h4>Free WiFi</h4>
+                <p>Ultra-fast complimentary connectivity throughout the entire property to keep you seamlessly connected.</p>
+            </div>
+            <div class="feature-card reveal reveal-delay-3">
+                <div class="feature-icon"><i class="fas fa-utensils"></i></div>
+                <h4>Fine Dining</h4>
+                <p>Award-winning cuisine prepared by world-renowned chefs using locally sourced, seasonal ingredients.</p>
+            </div>
+            <div class="feature-card reveal reveal-delay-1">
+                <div class="feature-icon"><i class="fas fa-swimming-pool"></i></div>
+                <h4>Swimming Pool</h4>
+                <p>An infinity pool overlooking the horizon — the perfect setting for an unforgettable afternoon escape.</p>
+            </div>
+            <div class="feature-card reveal reveal-delay-2">
+                <div class="feature-icon"><i class="fas fa-spa"></i></div>
+                <h4>Spa & Wellness</h4>
+                <p>Rejuvenate your mind and body with our holistic treatments and serene therapeutic environments.</p>
+            </div>
+            <div class="feature-card reveal reveal-delay-3">
+                <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                <h4>24/7 Service</h4>
+                <p>Round-the-clock concierge service dedicated to fulfilling your every desire, at any hour.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="rooms-section" id="rooms">
+        <div class="section-title reveal">
+            <span class="label">Accommodations</span>
+            <h2>Discover Our <em>Rooms</em></h2>
+            <div class="gold-line"></div>
+        </div>
+        <div class="rooms-grid">
+            <div class="room-card reveal reveal-delay-1">
+                <div class="room-img-wrap">
+                    <img src="images/r1.jpg" alt="Deluxe Room" />
+                    <span class="room-tag">✦ Popular</span>
+                </div>
+                <div class="room-info">
+                    <h4>Deluxe Room</h4>
+                    <p class="room-features"><i class="fas fa-check"></i> King Bed &nbsp; <i class="fas fa-check"></i> City View &nbsp; <i class="fas fa-check"></i> 42m²</p>
+                    <div class="room-bottom">
+                        <div class="room-price">
+                            <span class="amount">$285</span>
+                            <span class="per"> / night</span>
+                        </div>
+                        <a href="contact.html" class="btn-room">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card reveal reveal-delay-2">
+                <div class="room-img-wrap">
+                    <img src="images/r3.jpg" alt="Executive Suite" />
+                    <span class="room-tag">✦ Premium</span>
+                </div>
+                <div class="room-info">
+                    <h4>Executive Suite</h4>
+                    <p class="room-features"><i class="fas fa-check"></i> King Bed &nbsp; <i class="fas fa-check"></i> Ocean View &nbsp; <i class="fas fa-check"></i> 78m²</p>
+                    <div class="room-bottom">
+                        <div class="room-price">
+                            <span class="amount">$520</span>
+                            <span class="per"> / night</span>
+                        </div>
+                        <a href="contact.html" class="btn-room">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card reveal reveal-delay-3">
+                <div class="room-img-wrap">
+                    <img src="images/r2.jpg" alt="Grand Villa" />
+                    <span class="room-tag">✦ Exclusive</span>
+                </div>
+                <div class="room-info">
+                    <h4>Grand Villa</h4>
+                    <p class="room-features"><i class="fas fa-check"></i> 2 Beds &nbsp; <i class="fas fa-check"></i> Garden View &nbsp; <i class="fas fa-check"></i> 145m²</p>
+                    <div class="room-bottom">
+                        <div class="room-price">
+                            <span class="amount">$890</span>
+                            <span class="per"> / night</span>
+                        </div>
+                        <a href="contact.html" class="btn-room">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card reveal reveal-delay-1">
+                <div class="room-img-wrap">
+                    <img src="images/ro1.webp" alt="Royal Penthouse" />
+                    <span class="room-tag">✦ Top Floor</span>
+                </div>
+                <div class="room-info">
+                    <h4>Royal Penthouse</h4>
+                    <p class="room-features"><i class="fas fa-check"></i> King Bed &nbsp; <i class="fas fa-check"></i> Panoramic &nbsp; <i class="fas fa-check"></i> 200m²</p>
+                    <div class="room-bottom">
+                        <div class="room-price">
+                            <span class="amount">$1,450</span>
+                            <span class="per"> / night</span>
+                        </div>
+                        <a href="contact.html" class="btn-room">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card reveal reveal-delay-2">
+                <div class="room-img-wrap">
+                    <img src="images/ro2.webp" alt="Lakeside Cabin" />
+                    <span class="room-tag">✦ Romantic</span>
+                </div>
+                <div class="room-info">
+                    <h4>Lakeside Cabin</h4>
+                    <p class="room-features"><i class="fas fa-check"></i> Double Bed &nbsp; <i class="fas fa-check"></i> Lake View &nbsp; <i class="fas fa-check"></i> 55m²</p>
+                    <div class="room-bottom">
+                        <div class="room-price">
+                            <span class="amount">$395</span>
+                            <span class="per"> / night</span>
+                        </div>
+                        <a href="contact.html" class="btn-room">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card reveal reveal-delay-3">
+                <div class="room-img-wrap">
+                    <img src="images/ro3.webp" alt="Sky Loft" />
+                    <span class="room-tag">✦ New</span>
+                </div>
+                <div class="room-info">
+                    <h4>Sky Loft</h4>
+                    <p class="room-features"><i class="fas fa-check"></i> King Bed &nbsp; <i class="fas fa-check"></i> Sky View &nbsp; <i class="fas fa-check"></i> 68m²</p>
+                    <div class="room-bottom">
+                        <div class="room-price">
+                            <span class="amount">$460</span>
+                            <span class="per"> / night</span>
+                        </div>
+                        <a href="contact.html" class="btn-room">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+        <div class="section-title reveal">
+            <span class="label">Visual Stories</span>
+            <h2>A Glimpse of <em>Paradise</em></h2>
+            <div class="gold-line"></div>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal">
+                <img src="images/81.jpg" alt="Resort Pool" />
+                <div class="gallery-overlay"><span>The Pool</span></div>
+            </div>
+            <div class="gallery-item reveal reveal-delay-1">
+                <img src="images/de.jpg" alt="Lobby" />
+                <div class="gallery-overlay"><span>Grand Lobby</span></div>
+            </div>
+            <div class="gallery-item reveal reveal-delay-2">
+                <img src="images/d1.webp" alt="Lounge" />
+                <div class="gallery-overlay"><span>Lounge</span></div>
+            </div>
+            <div class="gallery-item reveal reveal-delay-1">
+                <img src="images/ef.webp" alt="Suite" />
+                <div class="gallery-overlay"><span>Executive Suite</span></div>
+            </div>
+            <div class="gallery-item reveal reveal-delay-3">
+                <img src="images/f7.webp" alt="Garden" />
+                <div class="gallery-overlay"><span>Gardens</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section" id="testimonials">
+        <div class="section-title reveal">
+            <span class="label">Testimonials</span>
+            <h2>Words from Our <em>Guests</em></h2>
+            <div class="gold-line"></div>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal reveal-delay-1">
+                <div class="quote-icon">"</div>
+                <div class="stars">★★★★★</div>
+                <p>An absolutely transcendent experience. The attention to detail is remarkable — from the moment we arrived, we felt like royalty. Without question, the finest hotel I have ever stayed at.</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">SM</div>
+                    <div class="author-info">
+                        <div class="name">Sarah Mitchell</div>
+                        <div class="origin">New York, USA</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal reveal-delay-2">
+                <div class="quote-icon">"</div>
+                <div class="stars">★★★★★</div>
+                <p>The spa alone is worth the trip. Our honeymoon here was pure magic — the sunset views from our suite left us speechless. We are already planning our return.</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JL</div>
+                    <div class="author-info">
+                        <div class="name">James & Laura</div>
+                        <div class="origin">London, UK</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal reveal-delay-3">
+                <div class="quote-icon">"</div>
+                <div class="stars">★★★★★</div>
+                <p>I have traveled extensively for business, and Luxury Stay stands apart. The cuisine is extraordinary, the service impeccable, and the ambiance is nothing short of breathtaking.</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RK</div>
+                    <div class="author-info">
+                        <div class="name">Raj Kapoor</div>
+                        <div class="origin">Mumbai, India</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item reveal">
+                <div class="stat-label"><i class="fas fa-bed"></i></div>
+                <div class="stat-number" data-target="186" data-suffix="">0</div>
+                <div class="stat-label">Luxury Rooms</div>
+            </div>
+            <div class="stat-item reveal reveal-delay-1">
+                <div class="stat-label"><i class="fas fa-users"></i></div>
+                <div class="stat-number" data-target="24580" data-suffix="">0</div>
+                <div class="stat-label">Guests Served</div>
+            </div>
+            <div class="stat-item reveal reveal-delay-2">
+                <div class="stat-label"><i class="fas fa-star"></i></div>
+                <div class="stat-number" data-target="4890" data-suffix="">0</div>
+                <div class="stat-label">5-Star Reviews</div>
+            </div>
+            <div class="stat-item reveal reveal-delay-3">
+                <div class="stat-label"><i class="fas fa-trophy"></i></div>
+                <div class="stat-number" data-target="25" data-suffix="">0</div>
+                <div class="stat-label">Years of Excellence</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-content reveal">
+            <span class="label">Ready to Experience</span>
+            <h2>Book Your <em>Dream Stay</em> Today</h2>
+            <p>Let us craft an unforgettable escape tailored exclusively for you. Your journey into luxury begins with a single step.</p>
+            <a href="contact.html" class="btn-primary-gold">Reserve Now</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo"><span>Luxury</span> Stay</span>
+                <p>A sanctuary of refined elegance nestled in nature's embrace. Crafting extraordinary experiences since 2000.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="#">Room Service</a></li>
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Airport Transfer</a></li>
+                    <li><a href="#">Event Planning</a></li>
+                    <li><a href="#">Concierge</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h5>Get In Touch</h5>
+                <p><i class="fas fa-map-marker-alt"></i> 742 Evergreen Terrace, Beverly Hills, CA 90210</p>
+                <p><i class="fas fa-phone"></i> +1 (800) 555-0199</p>
+                <p><i class="fas fa-envelope"></i> reservations@luxurystay.com</p>
+                <p><i class="fas fa-clock"></i> 24 / 7 Concierge Available</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Luxury Stay. All Rights Reserved. Designed with elegance.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

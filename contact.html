@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Luxury Stay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container-fluid">
+            <a href="index.html" class="nav-logo"><span>Luxury</span> Stay</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn-book-nav">Book Now</a>
+            <div class="hamburger" onclick="document.querySelector('.mobile-menu').classList.add('open')">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <button class="mobile-close" onclick="document.querySelector('.mobile-menu').classList.remove('open')">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" style="color: var(--gold-light); font-size: 1.2rem; letter-spacing: 3px; margin-top: 1rem;">Book Now</a>
+    </div>
+
+    <section class="page-hero">
+        <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1551882037-c1ba1e9455e0?w=1920&q=80');"></div>
+        <div class="page-hero-content">
+            <span class="label">Get In Touch</span>
+            <h1>Contact <em>Us</em></h1>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <h3>Reserve Your <em style="font-style:italic;color:var(--gold-light);">Stay</em></h3>
+                <p>We would be delighted to assist you in planning your perfect getaway. Our dedicated reservations team is available around the clock to ensure every detail of your stay is exactly as you envision.</p>
+
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-detail-text">
+                        <div class="cd-title">Address</div>
+                        <div class="cd-val">742 Evergreen Terrace<br />Beverly Hills, CA 90210</div>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-detail-text">
+                        <div class="cd-title">Reservations</div>
+                        <div class="cd-val">+1 (800) 555-0199</div>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-detail-text">
+                        <div class="cd-title">Email</div>
+                        <div class="cd-val">reservations@luxurystay.com</div>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+                    <div class="contact-detail-text">
+                        <div class="cd-title">Availability</div>
+                        <div class="cd-val">24 hours / 7 days a week</div>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><i class="fas fa-car"></i></div>
+                    <div class="contact-detail-text">
+                        <div class="cd-title">Airport Transfer</div>
+                        <div class="cd-val">Complimentary luxury transfer available</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form reveal reveal-delay-2">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Arthur Beaumont" />
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="your@email.com" />
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+1 (555) 000-0000" />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="roomType">Room Type</label>
+                    <select id="roomType">
+                        <option value="" disabled selected>Select a Room</option>
+                        <option value="deluxe">Deluxe Room — $285 / night</option>
+                        <option value="executive">Executive Suite — $520 / night</option>
+                        <option value="villa">Grand Villa — $890 / night</option>
+                        <option value="penthouse">Royal Penthouse — $1,450 / night</option>
+                        <option value="lakeside">Lakeside Cabin — $395 / night</option>
+                        <option value="skyloft">Sky Loft — $460 / night</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin" />
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout" />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests">
+                        <option value="1">1 Guest</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5+ Guests</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" placeholder="Tell us about any special arrangements or preferences..."></textarea>
+                </div>
+                <button class="btn-submit" onclick="alert('Thank you for your reservation request! Our team will be in touch within 24 hours.')">Send Reservation</button>
+            </div>
+        </div>
+
+        <div class="contact-map reveal" style="margin-top:4rem;">
+            <div class="map-placeholder">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>742 Evergreen Terrace, Beverly Hills, CA 90210</p>
+                <p style="color: var(--gold); font-size: 0.68rem; letter-spacing: 2px; text-transform: uppercase; margin-top: 0.5rem;">Interactive Map Coming Soon</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo"><span>Luxury</span> Stay</span>
+                <p>A sanctuary of refined elegance nestled in nature's embrace. Crafting extraordinary experiences since 2000.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="#">Room Service</a></li>
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Airport Transfer</a></li>
+                    <li><a href="#">Event Planning</a></li>
+                    <li><a href="#">Concierge</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h5>Get In Touch</h5>
+                <p><i class="fas fa-map-marker-alt"></i> 742 Evergreen Terrace, Beverly Hills, CA 90210</p>
+                <p><i class="fas fa-phone"></i> +1 (800) 555-0199</p>
+                <p><i class="fas fa-envelope"></i> reservations@luxurystay.com</p>
+                <p><i class="fas fa-clock"></i> 24 / 7 Concierge Available</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Luxury Stay. All Rights Reserved. Designed with elegance.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
